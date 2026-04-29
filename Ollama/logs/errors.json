@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2026-04-29T12:54:41.174493",
+    "error_type": "OSError",
+    "error_message": "[Errno 48] Address already in use",
+    "diagnosis": "Port already in use",
+    "fix_applied": "Increment port by 1",
+    "fix_result": "success",
+    "retries": 1,
+    "operation": "start_http_server",
+    "status": "fixed_automatically"
+  },
+  {
+    "timestamp": "2026-04-29T13:03:18.763832",
+    "error_type": "ValueError",
+    "error_message": "Unknown action: ollama.update_models",
+    "diagnosis": "Could not determine safe automatic fix.",
+    "fix_applied": "Escalate to user for manual action.",
+    "fix_result": "failed",
+    "retries": 1,
+    "operation": "handle_macos_command",
+    "details": "Escalation requested",
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-04-29T13:03:58.177801",
+    "error_type": "ValueError",
+    "error_message": "Unknown action: ollama.update_models",
+    "diagnosis": "Could not determine safe automatic fix.",
+    "fix_applied": "Escalate to user for manual action.",
+    "fix_result": "failed",
+    "retries": 1,
+    "operation": "handle_macos_command",
+    "details": "Escalation requested",
+    "status": "failed"
+  },
+  {
+    "timestamp": "2026-04-29T13:08:24.778967",
+    "error_type": "OSError",
+    "error_message": "[Errno 48] Address already in use",
+    "diagnosis": "Port already in use",
+    "fix_applied": "Increment port by 1",
+    "fix_result": "success",
+    "retries": 1,
+    "operation": "start_http_server",
+    "status": "fixed_automatically"
+  },
+  {
+    "timestamp": "2026-04-29T14:22:00.457115",
+    "error_type": "OSError",
+    "error_message": "[Errno 48] Address already in use",
+    "diagnosis": "Port already in use",
+    "fix_applied": "Increment port by 1",
+    "fix_result": "success",
+    "retries": 1,
+    "operation": "start_http_server",
+    "status": "fixed_automatically"
+  },
+  {
+    "timestamp": "2026-04-29T14:51:20.078487",
+    "error_type": "OSError",
+    "error_message": "[Errno 48] Address already in use",
+    "diagnosis": "Port already in use",
+    "fix_applied": "Increment port by 1",
+    "fix_result": "success",
+    "retries": 1,
+    "operation": "start_http_server",
+    "status": "fixed_automatically"
+  },
+  {
+    "timestamp": "2026-04-29T22:34:44.293854",
+    "error_type": "OSError",
+    "error_message": "[Errno 48] Address already in use",
+    "diagnosis": "Port already in use",
+    "fix_applied": "Increment port by 1",
+    "fix_result": "success",
+    "retries": 1,
+    "operation": "start_http_server",
+    "status": "fixed_automatically"
+  },
+  {
+    "timestamp": "2026-04-29T22:34:44.294312",
+    "error_type": "OSError",
+    "error_message": "[Errno 48] Address already in use",
+    "diagnosis": "Port already in use",
+    "fix_applied": "Increment port by 1",
+    "fix_result": "success",
+    "retries": 1,
+    "operation": "start_http_server",
+    "status": "fixed_automatically"
+  }
+]

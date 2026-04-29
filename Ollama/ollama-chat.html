@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ollama Chat</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles/ollama-chat.css">
+</head>
+<body>
+
+<div id="header">
+  <div id="header-left">
+    <div id="logo">jarvis<span>/local</span></div>
+    <div id="status">
+      <div id="status-dot"></div>
+      <span id="status-text">localhost:11434</span>
+    </div>
+  </div>
+  <div id="header-right">
+    <select id="model-select">
+      <option value="llama3.2">llama3.2</option>
+    </select>
+    <button id="error-log-btn" title="Self-healing logs">🐞</button>
+    <button id="clear-btn">clear</button>
+  </div>
+</div>
+
+<div id="error-log-panel" class="hidden">
+  <div id="error-log-head">
+    <span>self-healing logs</span>
+    <div id="error-log-actions">
+      <button id="error-log-refresh">refresh</button>
+      <button id="error-log-clear">clear</button>
+      <button id="error-log-close">close</button>
+    </div>
+  </div>
+  <div id="error-log-list"></div>
+</div>
+
+<div id="hud">
+  <div id="hud-left">
+    <div class="hud-pill" id="hud-listening"><span class="hud-wave"></span><span>LISTENING</span></div>
+    <div class="hud-pill" id="hud-thinking"><span class="hud-wave"></span><span>THINKING</span></div>
+    <div class="hud-pill" id="hud-speaking"><span class="hud-wave"></span><span>SPEAKING</span></div>
+  </div>
+  <div id="hud-right">
+    <span id="hud-model">model: llama3.2</span>
+    <span id="hud-latency">latency: -- ms</span>
+  </div>
+</div>
+
+<div id="messages">
+  <div class="empty-state" id="empty-state">
+    <div class="empty-icon">◎</div>
+    <h2>JARVIS local console</h2>
+    <p>Private AI running on your machine. Ask naturally - no API keys, no cloud relay.</p>
+    <div class="suggestions">
+      <button class="suggestion-chip" data-prompt="Give me a focused plan for my day in 5 bullet points.">Daily copilot</button>
+      <button class="suggestion-chip" data-prompt="Write a Python script to rename files in a folder">Python helper</button>
+      <button class="suggestion-chip" data-prompt="What are the key differences between REST and GraphQL?">REST vs GraphQL</button>
+      <button class="suggestion-chip" data-prompt="Help me write a professional email to decline a meeting">Email draft</button>
+    </div>
+  </div>
+</div>
+
+<div id="error-bar"></div>
+
+<div id="input-area">
+  <div id="reminder-panel">
+    <div id="reminder-header">
+      <span>reminders</span>
+      <span id="reminder-count">0 active</span>
+    </div>
+    <div id="reminder-list"></div>
+  </div>
+  <div id="input-row">
+    <textarea id="input" placeholder="Ask JARVIS anything..." rows="1"></textarea>
+    <button id="mute-btn" title="Mute voice reply">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M2 5.6h2.1L7 3v8L4.1 8.4H2v-2.8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+        <path d="M9.2 5.1c.5.4.8 1 .8 1.9s-.3 1.5-.8 1.9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <button id="voice-btn" title="Voice input">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M7 1.8a2.2 2.2 0 0 1 2.2 2.2v3.2A2.2 2.2 0 0 1 7 9.4a2.2 2.2 0 0 1-2.2-2.2V4A2.2 2.2 0 0 1 7 1.8Z" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M3.2 6.8a3.8 3.8 0 0 0 7.6 0M7 10.8V12.3M5.2 12.3h3.6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <button id="send-btn" disabled>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <path d="M7 12V2M2 7l5-5 5 5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+  <div id="input-footer">
+    <span id="input-hint">Enter send - Shift+Enter line break - Hold Space for push-to-talk</span>
+    <span id="char-count"></span>
+  </div>
+</div>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

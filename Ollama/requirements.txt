@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+apscheduler
+python-dateutil
+uuid
+pathlib
+gitpython
+traceback2
+asyncio

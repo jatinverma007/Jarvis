@@ -1,0 +1,30 @@
+export function getDom() {
+  return {
+    messagesEl: document.getElementById('messages'),
+    inputEl: document.getElementById('input'),
+    sendBtn: document.getElementById('send-btn'),
+    voiceBtn: document.getElementById('voice-btn'),
+    muteBtn: document.getElementById('mute-btn'),
+    modelSelect: document.getElementById('model-select'),
+    errorLogBtn: document.getElementById('error-log-btn'),
+    clearBtn: document.getElementById('clear-btn'),
+    errorLogPanel: document.getElementById('error-log-panel'),
+    errorLogList: document.getElementById('error-log-list'),
+    errorLogClose: document.getElementById('error-log-close'),
+    errorLogRefresh: document.getElementById('error-log-refresh'),
+    errorLogClear: document.getElementById('error-log-clear'),
+    errorBar: document.getElementById('error-bar'),
+    emptyState: document.getElementById('empty-state'),
+    statusDot: document.getElementById('status-dot'),
+    statusText: document.getElementById('status-text'),
+    charCount: document.getElementById('char-count'),
+    hudListening: document.getElementById('hud-listening'),
+    hudThinking: document.getElementById('hud-thinking'),
+    hudSpeaking: document.getElementById('hud-speaking'),
+    hudModel: document.getElementById('hud-model'),
+    hudLatency: document.getElementById('hud-latency'),
+    reminderList: document.getElementById('reminder-list'),
+    reminderCount: document.getElementById('reminder-count'),
+    suggestionChips: document.querySelectorAll('.suggestion-chip')
+  };
+}
